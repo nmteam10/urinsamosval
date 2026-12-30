@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#041326">
+  <meta name="description" content="Уринский самосвал — команда по робототехнике из села Уро. О команде и наших выступлениях на Робостарте, Байкал Робофесте и турнире Булат.">
+  <title>Уринский самосвал | Команда по робототехнике</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <nav class="menu" aria-label="Основное меню">
+    <a href="#about">О нас</a>
+    <a href="#home" class="brand" aria-label="Уринский самосвал, в начало"><img src="assets/mark.svg" alt="" width="72" height="45"></a>
+    <a href="#events">Мероприятия</a>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <img class="truck" src="assets/us-22.webp" width="1962" height="801" fetchpriority="high" alt="">
+      <div class="wrap">
+        <p class="intro"><span class="stripes" aria-hidden="true"></span>Команда по робототехнике</p>
+        <h1>Уринский<br>самосвал</h1>
+        <a class="action" href="#about">О команде
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 2v19M4 13l8 8 8-8"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 id="about-title"><span class="stripes" aria-hidden="true"></span>О нас</h2>
+        <p>Наша команда из&nbsp;села Уро существует с&nbsp;2022&nbsp;года. Мы собираем и&nbsp;программируем роботов, участвуем в&nbsp;соревнованиях и&nbsp;фестивалях по&nbsp;робототехнике.</p>
+      </div>
+    </section>
+
+    <section class="events wrap" id="events" aria-labelledby="events-title">
+      <div class="section-head">
+        <h2 id="events-title"><span class="stripes" aria-hidden="true"></span>Участие в мероприятиях</h2>
+        <output aria-live="polite" aria-atomic="true"></output>
+      </div>
+      <div class="stage">
+        <div class="controls" hidden>
+          <button type="button" aria-controls="cards" aria-label="Предыдущее мероприятие" id="prev" disabled>
+            <svg width="30" height="28" viewBox="0 0 26 24" aria-hidden="true"><path d="M25 12H2m10-10L2 12l10 10"/></svg>
+          </button>
+          <button type="button" aria-controls="cards" aria-label="Следующее мероприятие" id="next">
+            <svg width="30" height="28" viewBox="0 0 26 24" aria-hidden="true"><path d="M1 12h23M14 2l10 10-10 10"/></svg>
+          </button>
+        </div>
+        <div class="cards" id="cards" tabindex="0" role="group" aria-label="Карточки мероприятий">
+          <article>
+            <img draggable="false" src="assets/art-0.webp" width="619" height="410" alt="" loading="lazy">
+            <div class="details">
+              <time datetime="2023-05">Май 2023 года</time>
+              <h3>Робостарт – 2023</h3>
+              <p>Весной 2023 года наша команда приняла участие в конкурсе по робототехнике «Робостарт».</p>
+            </div>
+          </article>
+          <article>
+            <img draggable="false" src="assets/art-1.webp" width="619" height="410" alt="" loading="lazy">
+            <div class="details">
+              <time datetime="2025-11-20">20 ноября 2025 года</time>
+              <h3>Байкал Робофест – 2025</h3>
+              <p>Выступили на «Байкал Робофесте». Здесь участники пишут программы, по которым роботы выполняют задания на площадке.</p>
+            </div>
+          </article>
+          <article>
+            <img draggable="false" src="assets/art-2.webp" width="619" height="410" alt="" loading="lazy">
+            <div class="details">
+              <time datetime="2026-03-13">13 марта 2026 года</time>
+              <h3>Булат – 2026</h3>
+              <p>Участвовали в республиканском турнире в Улан-Удэ. В программе были гонки и робосумо, где нужно вытолкнуть соперника за пределы ринга.</p>
+            </div>
+          </article>
+          <article>
+            <img draggable="false" src="assets/art-3.webp" width="619" height="410" alt="" loading="lazy">
+            <div class="details">
+              <time datetime="2026-04-28">28 апреля 2026 года</time>
+              <h3>Робостарт – 2026</h3>
+              <p>Через три года мы вернулись на «Робостарт». Апрельский конкурс по робототехнике прошёл в Баргузине.</p>
+            </div>
+          </article>
+          <article>
+            <img draggable="false" src="assets/art-4.webp" width="619" height="410" alt="" loading="lazy">
+            <div class="details">
+              <time datetime="2026-10-27">27 октября 2026 года</time>
+              <h3>Байкал Робофест – 2026</h3>
+              <p>Второй год подряд выступили на «Байкал Робофесте» вместе с другими командами робототехников Бурятии.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="position" hidden>
+        <span class="tip">Тяните карточки или ведите курсором по шкале</span>
+        <div class="steps" role="group" aria-label="Быстрый переход к мероприятиям"></div>
+      </div>
+    </section>
+
+    <section class="more" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title">Хотите узнать больше про нашу команду?</h2>
+        <a class="action" href="https://robototehnika03.tilda.ws/" target="_blank" rel="noopener noreferrer">Нажми сюда
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#home" aria-label="К началу страницы"><img src="assets/team.svg" alt="Уринский самосвал" width="94" height="92"></a>
+    <p>Уринский самосвал. <span>2022-2026</span></p>
+    <a class="max" href="https://max.ru/join/38at1vmKt4_9ImkHL3G7fTJfIVJOXoCBqjzvi8gsQ-I" aria-label="Главная страница мессенджера MAX" target="_blank" rel="noopener noreferrer"><img src="assets/max.svg" alt="MAX" width="42" height="42"></a>
+  </footer>
+</body>
+</html>
